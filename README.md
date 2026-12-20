@@ -60,3 +60,10 @@ Our project uses the following testing methods:
 3. API Testing
 4. Selenium Automation Testing
 5. Manual Testing
+## Testing Methods
+
+- Unit Testing using Jest
+- Integration Testing
+- API Testing
+- Selenium Automation Testing
+- Manual Testing
