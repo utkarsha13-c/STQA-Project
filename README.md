@@ -51,3 +51,12 @@ tests/unit/test_script.test.js         Jest UI, auth, and localStorage persisten
 tests/integration/api_test.py          Local HTTP server verification tests
 tests/integration/integration_test.py  Selenium account and task persistence workflow
 ```
+## Testing Methods
+
+Our project uses the following testing methods:
+
+1. Unit Testing using Jest
+2. Integration Testing
+3. API Testing
+4. Selenium Automation Testing
+5. Manual Testing
